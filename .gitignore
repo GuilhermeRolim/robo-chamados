@@ -1,0 +1,8 @@
+# arquivos gerados pelo robo (podem conter dados de chamados)
+Chamados/
+Chamados-teste/
+robo-log.txt
+robo-estado.txt*
+robo-config.txt
+robo-falha-*.png
+robo-tempo-*.png
